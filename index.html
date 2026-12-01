@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-lom — Qora metall aylanmasi nazorati</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <img src="favicon.svg" alt="" width="34" height="34">
+      <div>
+        <div class="brand-name">E-lom</div>
+        <div class="brand-sub">Farg‘ona tumani</div>
+      </div>
+    </div>
+    <nav id="nav">
+      <a href="#monitoring" data-roles="hokimlik">📊 Monitoring</a>
+      <a href="#qabul" data-roles="punkt">⚖️ Lom qabul qilish</a>
+      <a href="#aktlar" data-roles="hokimlik,punkt">🧾 Qabul aktlari</a>
+      <a href="#ombor" data-roles="hokimlik,punkt">🏬 Ombor qoldig‘i</a>
+      <a href="#jonatma" data-roles="hokimlik,punkt,zavod">🚚 Jo‘natmalar</a>
+      <a href="#reyestr" data-roles="hokimlik">📇 Subyektlar reyestri</a>
+      <a href="#royxat" data-roles="hokimlik,punkt,zavod">📝 Ro‘yxatdan o‘tish</a>
+      <a href="#xavf" data-roles="hokimlik">🚨 Ogohlantirishlar <span class="badge" id="alertCount"></span></a>
+      <a href="#tekshir" data-roles="hokimlik,punkt,zavod">🔎 Aktni tekshirish</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn ghost small" id="resetDemo">Demo ma’lumotlarni tiklash</button>
+      <p class="muted tiny">Prototip · ma’lumotlar namunaviy</p>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <button class="btn ghost small menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+      <h1 id="pageTitle">Monitoring</h1>
+      <div class="role">
+        <label for="roleSel" class="muted small">Kabinet:</label>
+        <select id="roleSel">
+          <option value="hokimlik">Tuman hokimligi (nazorat)</option>
+          <option value="punkt">Lom qabul punkti</option>
+          <option value="zavod">Qayta ishlovchi korxona</option>
+        </select>
+        <select id="actorSel" title="Kabinet egasi"></select>
+      </div>
+    </header>
+    <div class="demo-note">⚠️ Bu — “E-lom” platformasining ishchi prototipi. Barcha subyektlar, raqamlar va mahallalar namunaviy (demo). Ma’lumotlar faqat shu brauzerda saqlanadi.</div>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
